@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Council — Different AI Minds. One Better Answer.</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><span class="brand-icon">✦</span><span>AI Council</span></div>
+  <button class="nav active" data-page="home">⌂ <span>Home</span></button>
+  <button class="nav" data-page="history">◷ <span>Discussion history</span></button>
+  <div class="side-bottom"><div class="mini">AI COUNCIL <span>DEMO</span></div><p>Different AI Minds.<br>One Better Answer.</p></div>
+</aside>
+<main>
+<header><button class="menu" id="menu">☰</button><div class="crumb">Workspace <span>/</span> <b id="pageName">New discussion</b></div><button class="theme" id="theme">☾</button></header>
+<section id="homePage">
+  <div class="hero"><div class="eyebrow">MULTI-MODEL INTELLIGENCE</div><h1>Better answers begin<br>with <em>different perspectives.</em></h1><p>Ask once. Compare multiple AI perspectives. See where they agree, where they differ, and what a combined answer looks like.</p></div>
+  <div class="panel">
+    <div class="panel-heading"><div><h2>Start a discussion</h2><p>Choose your AI models and enter a question.</p></div><span class="pill">DEMO MODE</span></div>
+    <label>SELECT AI MODELS</label>
+    <div class="models">
+      <label class="model"><input type="checkbox" checked><span class="model-logo gpt">G</span><span><b>GPT</b><small>OpenAI</small></span></label>
+      <label class="model"><input type="checkbox" checked><span class="model-logo gem">✦</span><span><b>Gemini</b><small>Google</small></span></label>
+      <label class="model"><input type="checkbox" checked><span class="model-logo cla">C</span><span><b>Claude</b><small>Anthropic</small></span></label>
+    </div>
+    <label for="question">YOUR QUESTION</label>
+    <textarea id="question" placeholder="Ask anything... e.g. How can AI help students learn programming more effectively?"></textarea>
+    <div class="form-bottom"><span>◉ Responses are simulated in this prototype.</span><button class="primary" id="start">Start AI discussion ↗</button></div>
+  </div>
+  <div class="features"><div><b>01 / Independent answers</b><p>Each model starts with the same question.</p></div><div><b>02 / Cross-review</b><p>Perspectives are compared in a visible discussion.</p></div><div><b>03 / Final synthesis</b><p>A consolidated answer highlights key points.</p></div></div>
+</section>
+<section id="discussionPage" class="hidden">
+  <div class="discussion-head"><div class="eyebrow">LIVE COUNCIL SESSION · DEMO</div><h1>AI Council discussion</h1><p id="asked"></p><span class="pill">SAMPLE RESPONSES — NOT LIVE AI</span></div>
+  <h2 class="section-title">Independent perspectives</h2><div class="answer-grid" id="answers"></div>
+  <h2 class="section-title">Cross-review discussion</h2><div class="talk" id="talk"></div>
+  <div class="insights"><div><span>✓</span><b>Areas of agreement</b><p>All perspectives identify the importance of clear goals, practical examples, and regular feedback.</p></div><div><span>↔</span><b>Different perspectives</b><p>They vary in emphasis: structured practice, personalization, and learning through projects.</p></div></div>
+  <div class="final"><div class="eyebrow">COUNCIL SYNTHESIS</div><h2>Combined answer</h2><p id="finalAnswer"></p><button class="secondary" id="copy">Copy final answer</button><button class="secondary" id="new">New discussion</button></div>
+</section>
+<section id="historyPage" class="hidden"><div class="hero"><div class="eyebrow">YOUR WORKSPACE</div><h1>Discussion history</h1><p>Your recent demo discussions are saved in this browser.</p></div><div class="panel" id="historyList">No discussions yet.</div></section>
+<footer>AI COUNCIL <span>Prototype · Demo responses only</span></footer>
+</main></div><script src="script.js"></script></body></html>
